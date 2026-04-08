@@ -1,0 +1,434 @@
+/*Barra de navegación*/
+.navbar{
+    padding: 2rem;
+    background-color: rgb(167, 218, 247);
+}
+
+.navbar-collapse{
+    align-items: center;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 600px){
+    .navbar-brand {
+        display: none;
+    }
+}
+
+/*Sección Hero*/
+.hero{
+    background-color: rgb(211, 235, 243);
+    min-height: 450px;
+    text-align: center;
+}
+
+/*Estilos generales*/
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    font-size: 2.5rem;
+    color: rgb(74, 149, 192);
+    font-family:'Pacifico' 
+}
+
+.hero-principal{
+    padding: 3rem;
+}
+
+.hero-imagen-perfil{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+h2{
+    font-size: 1.5rem;
+    color: rgb(74, 149, 192);
+    font-family:'Special Elite';
+}
+
+@media screen and (min-width: 1800px){
+    .hero-inferior-imagen{
+        max-width: 600px;
+    }
+}
+
+.seccion-oscura{
+    color: white;
+    background-color: rgb(135, 184, 80);
+}
+
+.p-general{
+    font-family:'Handlee';
+}
+
+.seccion-des{
+    font-size: 1.2rem;
+    color: bisque;
+}
+
+.btn-info{
+    font-size: 1.1rem;
+    margin: 20px;
+    font-family:'Kreon';
+    background-color: rgb(148, 200, 230);
+    color: rgb(5, 105, 163);
+}
+
+/*Sección CONOCE A*/
+.sobre-mi{
+    height: 500px;
+    padding: 10px;
+}
+
+.sobre-mi .contenedor{
+    max-width: 600px;
+    text-align: center;
+}
+
+.seccion-titulo{
+    font-size: 2rem;
+    padding: 15px 0;
+    font-family: 'Pacifico';
+    color: white;
+}
+
+.seccion-titulo2{
+    font-size: 2rem;
+    padding: 15px 0;
+    font-family: 'Pacifico';
+    color: black;
+}
+
+.seccion-texto{
+    font-size:1.2rem;
+}
+
+.seccion-clara{
+    color: black;
+    background-color: rgb(211, 240, 188);
+}
+
+/*EXPERIENCIA*/
+.experiencia{
+    padding: 40px 40px 60px 40px;
+}
+
+.experiencia-titulo{
+    font: 25px;
+    font-weight: bold;
+    margin: 10px 0;
+    font-family:'McLaren';
+    font-size: 1.2rem;
+}
+
+.experiencia i{
+    font-size: 2.5rem;
+    color: rgb(211, 240, 188);
+    background-color: rgb(74, 149, 192);
+    padding: 8px 19px;
+    border-radius: 50px;
+}
+
+.badges-contenedor{
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px 0;
+    font-family:'Kreon';
+}
+
+.badge{
+    margin: 5px;
+}
+
+.mi-badge{
+    background-color: rgb(175, 218, 243);
+    color: rgb(135, 184, 80);
+}
+
+.experiencia .columna{
+    padding: 20px;
+    border: 2px solid rgb(74, 149, 192);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    transition: all 0.2s ease-in;
+}
+
+.experiencia .columna:hover{
+    color: white;
+    background-color: rgb(135, 184, 80);
+}
+
+/*PROYECTOS*/
+.proyectos-recientes{
+    padding: 40px;
+}
+
+.proyectos-recientes img{
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    display: block;
+    transition: all 0.2s ease;
+}
+
+.proyectos-contenedor{
+    padding-top: 60px;
+    margin-bottom: 40px;
+}
+
+.overlay{
+    transition: all 2s ease;
+    opacity: 0;
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.overlay p{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.proyectos:hover .overlay{
+    opacity: 1;
+}
+
+.proyectos:hover img{
+    opacity: 0.2;
+}
+
+.proyectos{
+    position: relative;
+}
+
+
+.overlay .iconos-contenedor{
+    display: center;
+}
+
+.overlay i{
+    color: rgb(167, 218,247);
+    font-size: 60px;
+    margin: 10 px;
+}
+
+.proyectos img{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+/*DIS. EDITORIAL*/
+.articulos{
+    min-height: 500px;
+    padding: 30px;
+}
+
+.articulos .card{
+    width: 80%;
+    max-width: 600px;
+    margin: 20px;
+}
+
+.articulos .card-header{
+    font-weight: bold;
+}
+
+.editorial{
+    font-family: 'Kreon';
+    font-size: 1rem;
+    color: rgb(135, 184, 80);
+}
+
+
+
+/*Testimonios*/
+
+.testimonios{
+    padding: 40px 40px 80px 40px;
+}
+
+.testimonios .carousel{
+    max-width: 800px;
+}
+
+.carousel-item{
+    height: 500px;
+}
+
+.carousel-item .container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonio-imagen{
+    height: 150px;
+    width: 150px;
+    margin: 10px 10px 20px 10px;
+}
+
+.testimonio-texto{
+    max-width: 70%;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Port Lligat Slab';
+}
+
+.testimonio-info{
+    font-weight: bold;
+    text-align: center;
+}
+
+.testimonio-info p{
+    margin-bottom: 0;
+    font-family: 'GFS Didot';
+    font-size: 1.2REM;
+    color: rgb(69, 80, 6) ;
+}
+
+.testimonio-footer .client{
+    font-size: 1.2rem;
+}
+
+.testimonio-footer .cargo{
+    font-size: 0.9rem;
+    color: brown;
+}
+
+@media screen and (max-width:800px){
+    .testimonio-imagen{
+        height: 120px;
+        width: 120px;
+    }
+
+    .testimonio-texto{
+        font-size: 18px;
+    }
+}
+
+/*CONTACTO*/
+
+.contacto .container{
+    max-width: 1100px;
+    min-height: 200px;
+    padding: 20px;
+}
+
+.contacto .rectangulo{
+    margin-top: -5rem;
+    background-color: rgb(167, 218, 247);
+    border-radius: 10px;
+    box-shadow: 0px 1px 4px 1px rgb(97, 168, 235);
+}
+
+.contacto .row{
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.descripcion1{
+    color: rgb(74, 149, 192);
+}
+
+.contacto .descripcion{
+    color: rgb(74, 149, 192);
+    font-size: 1.2rem;
+}
+
+.contacto button{
+    color: rgb(74, 149, 192);
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgb(74, 149, 192);
+    padding: 1.25em 2em;
+    margin: 10px;
+    border-radius: 100px;
+    transition: all 0.2s ease-in-out;
+}
+
+.contacto button:hover{
+    background-color: rgb(78, 176, 206);
+    color: white;
+}
+
+.contacto button i{
+    color: rgb(74, 149, 192);
+    font-size: 1.3rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.contacto button:hover i{
+    color: white;
+}
+
+
+/*PIE DE PAGINA (FOOTER)*/
+.footer{
+    min-height: 500px;
+}
+
+.footer-icono{
+    height: 80px;
+    width: 80px;
+    margin: 10px;
+}
+
+.footer-texto{
+    font-size: 1.5rem;
+    padding: 20px;
+    margin-bottom: 30px;
+    font-family: 'Cabin Sketch';
+}
+
+.iconos-redes-sociales a{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    margin: 10px;
+    border: 2px solid rgb(135, 184, 80);
+    border-radius: 50%;
+    transition: all 0.2s ease-in;
+}
+
+.iconos-redes-sociales i{
+    color: rgb(135, 184, 80);
+    font-size: 1.5rem;
+    transition: all 0.2s ease-in;
+}
+
+.iconos-redes-sociales a:hover{
+    background-color: rgb(230, 183, 32);
+    border: 2px solid white;
+}
+
+.iconos-redes-sociales a:hover i{
+    color: white;
+}
+
+.derechos-de-autor{
+    font-size: 15px;
+    color: rgb(86, 139, 17);
+    padding: 20px;
+}
+
